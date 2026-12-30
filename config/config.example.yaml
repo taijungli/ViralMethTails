@@ -1,0 +1,27 @@
+samples: config/samples.tsv
+
+reference:
+  virus_fa: data/reference/HBV-ayw-J02203-pgRNA-dualEpsilon.fa
+  virus_gtf: null
+
+dorado:
+  bin: /path/to/dorado-0.8.1-linux-x64/bin/dorado
+  model: /path/to/models/rna004_130bps_sup@v5.1.0
+  modified_bases: m6A_DRACH
+
+minimap2:
+  threads: 8
+  k: 14
+
+modkit:
+  bin: /path/to/modkit/v0.2.8-rc1/dist/modkit
+  version: "0.2.8"
+  motifs:
+    - ["GAC", 1]
+    - ["AAC", 1]
+  thresholds:
+    - 0.80
+
+isoform_tools:
+  enabled:
+    - isoquant

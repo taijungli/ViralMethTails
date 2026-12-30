@@ -1,0 +1,40 @@
+configfile: "config/config.yaml"
+
+import pandas as pd
+
+SAMPLES_DF = pd.read_csv(
+    config["samples"],
+    sep="\t"
+).set_index("sample")
+
+SAMPLES = SAMPLES_DF.index.tolist()
+
+
+rule all:
+    input:
+        # A. Preprocessing
+        expand("results/preprocessing/{sample}.virus.sorted.bam", sample=SAMPLES),
+        expand("results/preprocessing/{sample}.virus.sorted.bam.bai", sample=SAMPLES),
+
+        # B. RNA Modification Analysis
+        expand("results/modification/{sample}.virus.MM.sorted.bam", sample=SAMPLES),
+        expand("results/modification/{sample}.virus.MM.sorted.bam.bai", sample=SAMPLES),
+        expand("results/modification/{sample}.virus.methyl.bed", sample=SAMPLES),
+        expand("results/modification/{sample}.virus.methyl.bdg", sample=SAMPLES),
+        expand("results/modification/{sample}.virus.calls.tsv", sample=SAMPLES),
+        expand("results/modification/{sample}.virus.calls.08.tsv", sample=SAMPLES),
+
+        # C. Poly(A) Estimation
+        expand("results/polya/{sample}.polyA.bam", sample=SAMPLES),
+        expand("results/polya/{sample}.polyA.tsv", sample=SAMPLES),
+
+        # D. Isoform Detection
+        expand("results/isoform/{sample}/transcripts.gtf", sample=SAMPLES),
+        expand("results/isoform/{sample}/transcript_counts.tsv", sample=SAMPLES),
+        expand("results/isoform/{sample}/transcript_tpm.tsv", sample=SAMPLES)
+
+
+include: "rules/preprocessing.smk"
+include: "rules/modification.smk"
+include: "rules/polya.smk"
+include: "rules/isoform.smk"

@@ -1,0 +1,26 @@
+# Snakemake cache and environments
+.snakemake/
+
+# Generated outputs
+results/
+logs/
+
+# Local machine-specific configuration
+config/config.yaml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.bak

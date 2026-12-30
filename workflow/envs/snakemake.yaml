@@ -1,0 +1,8 @@
+name: hbv_m6a
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - snakemake=8.30.0
+  - pandas
