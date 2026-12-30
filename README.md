@@ -213,3 +213,11 @@ after excluding header comments.
 **Affiliation:** Institute of Biomedical Sciences (IBMS),
 Academia Sinica, Taipei, Taiwan.
 
+## Associated Publication
+
+ViralMethyTail was developed to support a study on viral RNA
+modification and poly(A) tail profiling using nanopore direct
+RNA sequencing, with the associated manuscript currently
+under review.
+
+Full citation information will be provided upon publication.
