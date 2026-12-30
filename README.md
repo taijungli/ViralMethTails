@@ -201,9 +201,15 @@ Independent executions in separate working directories produced
 identical primary tabular outputs and identical GTF records
 after excluding header comments.
 
-## Author
+## Authors and Contributions
 
-Tai-Jung (Debbie) Li
+- **Tai-Jung (Debbie) Li** — Snakemake workflow development,
+  pipeline optimization, software integration, reproducibility
+  validation, and repository preparation.
 
-Academia Sinica / TIGP Molecular Medicine Program
+- **Kevin Tsai** — Development of the original analysis scripts
+  and establishment of the foundational analytical workflow.
+
+**Affiliation:** Institute of Biomedical Sciences (IBMS),
+Academia Sinica, Taipei, Taiwan.
 
