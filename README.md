@@ -203,9 +203,10 @@ after excluding header comments.
 
 ## Authors and Contributions
 
-- **Tai-Jung (Debbie) Li** — Snakemake workflow development,
-  pipeline optimization, software integration, reproducibility
-  validation, and repository preparation.
+- **Tai-Jung (Debbie) Li — Lead Developer and Maintainer.**
+  Snakemake workflow development, pipeline optimization,
+  software integration, reproducibility validation,
+  and repository preparation.
 
 - **Kevin Tsai** — Development of the original analysis scripts
   and establishment of the foundational analytical workflow.
