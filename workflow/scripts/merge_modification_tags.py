@@ -1,3 +1,6 @@
+# Original MM/ML tag restoration script developed by Chen-Hsin Albert Yu.
+# Integrated into the ViralMethTails Snakemake workflow by Tai-Jung Li.
+
 tag_dict = {}
 
 dorado_sam = snakemake.input.dorado
