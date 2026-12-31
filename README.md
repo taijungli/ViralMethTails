@@ -225,3 +225,7 @@ RNA sequencing, with the associated manuscript currently
 under review.
 
 Full citation information will be provided upon publication.
+
+## License
+
+Software licensing details will be finalized prior to the official release.
