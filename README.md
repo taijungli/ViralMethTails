@@ -203,7 +203,7 @@ after excluding header comments.
 
 ## Authors and Contributions
 
-- **Tai-Jung (Debbie) Li — Lead Developer and Maintainer.**
+- **Tai-Jung (Debbie) Li** — (Lead Developer and Maintainer)
   Snakemake workflow development, pipeline optimization,
   software integration, reproducibility validation,
   and repository preparation.
