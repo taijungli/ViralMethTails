@@ -210,6 +210,9 @@ after excluding header comments.
 - **Kevin Tsai** — Development of the original analysis scripts
   and establishment of the foundational analytical workflow.
 
+- **Chen-Hsin Albert Yu** — Development of the original Python
+  script for MM/ML tag restoration.
+
 **Affiliation:** Institute of Biomedical Sciences (IBMS),
 Academia Sinica, Taipei, Taiwan.
 
