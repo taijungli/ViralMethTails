@@ -1,9 +1,9 @@
-# ViralMethyTail
+# ViralMethTails
 
 **An integrated nanopore direct RNA sequencing pipeline for viral
 RNA modification, poly(A) tail, and isoform analysis.**
 
-ViralMethyTail is a modular Snakemake workflow designed for the
+ViralMethTails is a modular Snakemake workflow designed for the
 reproducible analysis of nanopore direct RNA sequencing (DRS) data.
 The workflow integrates read preprocessing, RNA modification analysis,
 poly(A) tail estimation, and transcript isoform detection.
@@ -12,7 +12,7 @@ The current implementation includes an HBV test dataset.
 
 ## Workflow Overview
 
-![ViralMethyTail workflow](docs/workflow.png)
+![ViralMethTails workflow](docs/workflow.png)
 
 
 ### A. Preprocessing
@@ -29,7 +29,7 @@ The current implementation includes an HBV test dataset.
 - Read-level modification call extraction
 - Confidence-based filtering and per-read summarization
 
-### C. Poly(A) Tail Estimation
+### C. Poly(A) Tail Profiling
 
 - Signal-based poly(A) tail estimation using Dorado
 - Extraction of poly(A) length information from BAM files
@@ -62,7 +62,7 @@ The workflow was tested on a Linux system with NVIDIA GPUs.
 
 ### 1. Obtain the workflow
 
-Clone or download the ViralMethyTail repository and enter its
+Clone or download the ViralMethTails repository and enter its
 root directory.
 
 ### 2. Create the Snakemake environment
@@ -174,7 +174,7 @@ discovery without a reference GTF annotation.
 ## Repository Structure
 
 ```text
-ViralMethyTail/
+ViralMethTails/
 ├── config/
 │   ├── config.example.yaml
 │   └── samples.tsv
@@ -213,12 +213,12 @@ after excluding header comments.
 - **Chen-Hsin Albert Yu** — Development of the original Python
   script for MM/ML tag restoration.
 
-**Affiliation:** Institute of Biomedical Sciences (IBMS),
+**Affiliation (Tai-Jung Li and Kevin Tsai):** Institute of Biomedical Sciences (IBMS),
 Academia Sinica, Taipei, Taiwan.
 
 ## Associated Publication
 
-ViralMethyTail was developed to support a study on viral RNA
+ViralMethTails was developed to support a study on viral RNA
 modification and poly(A) tail profiling using nanopore direct
 RNA sequencing, with the associated manuscript currently
 under review.
